@@ -1,4 +1,4 @@
-# Vaccine Alert
+# Jab Alert
 
 ## About 
 This is a program written in Python3 to alert the user of vaccine slots available on the [Co-Win portal](https://www.cowin.gov.in/home). In a nutshell, it pings (or asks) the portal for slot information. If the retrieved information is relevant for the user, the program raises an alarm and opens up the login page to instantly book the slots. 
